@@ -2,7 +2,7 @@
 
 Reference implementation for the Agent Harness coupling pattern.
 
-[![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.jss.2026.113157-blue)](https://doi.org/10.1016/j.jss.2026.113157) [![Zenodo](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.20576685-blue)](https://doi.org/10.5281/zenodo.20576685)
+[![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.jss.2026.113157-blue)](https://doi.org/10.1016/j.jss.2026.113157) [![Zenodo](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.20576685-blue)](https://doi.org/10.5281/zenodo.20576685) [![Hugging Face dataset](https://img.shields.io/badge/HuggingFace-false--heal--benchmark-yellow)](https://huggingface.co/datasets/SuneetM/false-heal-benchmark)
 
 Companion code for an article published in the *Journal of Systems and Software* (Elsevier):
 
