@@ -8,6 +8,8 @@ Companion code for an article published in the *Journal of Systems and Software*
 
 > Malhotra, S. (2026). "LLM Self-Healing of Web Locators as Assisted Triage: An Adversarial Benchmark, Deployment Lessons, and an Unconfirmed Cross-Layer Observability Blueprint." *Journal of Systems and Software*, 113157. https://doi.org/10.1016/j.jss.2026.113157 (journal pre-proof, available online 13 October 2026). Pre-print: https://ssrn.com/abstract=6963910
 
+**Errata (19 December 2026):** four statements in the article do not match the per-case results in `chaos/`. See [ERRATA.md](ERRATA.md).
+
 ---
 
 ## What this is
