@@ -4,7 +4,7 @@ services:
     image: postgres:15.5-alpine
     container_name: hlm-postgres
     restart: always
-    ports: ["5432:5432"]
+    ports: ["127.0.0.1:5432:5432"]
     volumes:
       - ./db/sql/init.sql:/docker-entrypoint-initdb.d/init.sql
     environment:
@@ -17,7 +17,7 @@ services:
     image: healenium/hlm-backend:3.5.1
     container_name: healenium
     restart: on-failure
-    ports: ["7878:7878"]
+    ports: ["127.0.0.1:7878:7878"]
     links: [postgres-db]
     environment:
       - SPRING_POSTGRES_DB=healenium
@@ -36,14 +36,14 @@ services:
     image: healenium/hlm-selector-imitator:1.6
     container_name: selector-imitator
     restart: on-failure
-    ports: ["8000:8000"]
+    ports: ["127.0.0.1:8000:8000"]
     networks: [healenium]
 
   hlm-proxy:
     image: healenium/hlm-proxy:2.2.1
     container_name: hlm-proxy
     restart: on-failure
-    ports: ["8085:8085"]
+    ports: ["127.0.0.1:8085:8085"]
     environment:
       - RECOVERY_TRIES=1
       - SCORE_CAP=.6
@@ -60,7 +60,7 @@ services:
     image: selenium/hub:latest
     container_name: selenium-hub
     restart: on-failure
-    ports: ["4442:4442","4443:4443","4444:4444"]
+    ports: ["127.0.0.1:4442:4442","127.0.0.1:4443:4443","127.0.0.1:4444:4444"]
     networks: [healenium]
 
   chrome:
