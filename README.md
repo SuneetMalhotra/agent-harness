@@ -8,7 +8,7 @@ Companion code for an article published in the *Journal of Systems and Software*
 
 > Malhotra, S. (2026). "LLM Self-Healing of Web Locators as Assisted Triage: An Adversarial Benchmark, Deployment Lessons, and an Unconfirmed Cross-Layer Observability Blueprint." *Journal of Systems and Software*, 113157. https://doi.org/10.1016/j.jss.2026.113157 (journal pre-proof, available online 13 October 2026). Pre-print: https://ssrn.com/abstract=6963910
 
-**Errata (19 December 2026):** four statements in the article do not match the per-case results in `chaos/`. See [ERRATA.md](ERRATA.md).
+**Errata (revised 29 December 2026):** [ERRATA.md](ERRATA.md) lists seven items where the article does not match the per-case results or code in `chaos/`. The ~26% false-heal rate is one of four combinations (range 26–45%), and Healenium did make false heals on `#id` targets.
 
 ---
 
