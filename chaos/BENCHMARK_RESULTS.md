@@ -1,5 +1,7 @@
 # Adversarial locator-healing benchmark — results (identity oracle)
 
+> **Read with [ERRATA.md](../ERRATA.md) (revised 29 December 2026).** The 27% LLM false-heal rate below is for Supabase Studio with the hosted model only; on the cases common to all resolvers it is 26–45%, depending on the application and model. Healenium's other 15 of 27 `#id` cases were false heals.
+
 Target: **Supabase Studio** (local, complex React admin UI). 65 labeled perturbations, 5 difficulty bands (11–12 each); 56 resolved on the scoring load (9 dropped to live-app drift). **Oracle: identity marker** — the true target is tagged with a persistent `data-truth` attribute before mutation; success = the resolved element IS that node (immune to text collisions, icon-only elements, layout shifts). The 3 Playwright resolvers share the identical per-case DOM; Healenium runs its own Selenium sessions on the same set.
 
 | Resolver | Recovery | False-heal | Miss | Median heal |
